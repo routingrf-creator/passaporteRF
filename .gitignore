@@ -40,6 +40,9 @@ yarn-error.log*
 public/hero/*.mov
 public/hero/*.MOV
 
+# Uncompressed portfolio video backups. Must stay outside public/ so they are not deployed.
+/video-originals/
+
 # firebase
 .firebase/
 

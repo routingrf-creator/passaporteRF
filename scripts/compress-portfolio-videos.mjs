@@ -21,7 +21,8 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const VIDEOS_DIR = path.join(ROOT, "public", "portfolio", "videos");
-const BACKUP_DIR = path.join(VIDEOS_DIR, "_originals");
+// Keep uncompressed backups outside public/ so Next and Firebase never upload them.
+const BACKUP_DIR = path.join(ROOT, "video-originals");
 
 const CRF = process.env.VIDEO_CRF ?? "28";
 const MAX_WIDTH = process.env.VIDEO_MAX_WIDTH ?? "1280";
@@ -199,7 +200,7 @@ function main() {
   if (!results.length) return;
 
   console.log("\nDone.");
-  console.log("Originals kept in public/portfolio/videos/_originals/");
+  console.log("Originals kept in video-originals/ (outside public/, not deployed).");
   console.log("");
 
   for (const result of results) {
