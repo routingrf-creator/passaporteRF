@@ -1,7 +1,15 @@
 {
   "hosting": {
     "public": "out",
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "**/_originals/**",
+      "**/*.mov",
+      "**/*.MOV",
+      "**/*.tmp.mp4"
+    ],
     "predeploy": ["npm run build"],
     "headers": [
       {
