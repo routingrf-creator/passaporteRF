@@ -14,6 +14,12 @@ export type PortfolioYoutubeVideoItem = {
   description?: string;
   /** Thumbnail shown until the user clicks play */
   poster: string;
+  /** CSS object-position for the poster (e.g. keep bottom overlay text visible) */
+  posterObjectPosition?: string;
+  /** CSS filter brightness multiplier (1 = unchanged) */
+  posterBrightness?: number;
+  /** Play-state dim overlay opacity 0–1 (default 0.2 in the player) */
+  posterOverlayOpacity?: number;
 };
 
 export type PortfolioImageItem = {
@@ -41,7 +47,7 @@ export type PortfolioGalleryItem =
   | PortfolioFileVideoItem;
 
 export type PhotosPortfolioItem = PortfolioImageItem & {
-  gridSlot: "left" | "mid-top-left" | "mid-top-right" | "mid-bottom" | "right";
+  gridSlot: "left" | "mid-top-left" | "mid-bottom" | "right";
 };
 
 export function isYoutubeVideoItem(
@@ -52,7 +58,7 @@ export function isYoutubeVideoItem(
 
 export const portfolioAssets = {
   coverPhoto: "/portfolio/assets/cover-photo.png",
-  whoWeArePhoto: "/portfolio/assets/who-we-are-photo.png",
+  whoWeArePhoto: "/portfolio/assets/who-we-are-photo.jpg",
   servicesPhoto: "/portfolio/assets/services-photo.jpg",
   processPhoto: "/portfolio/assets/process-photo.jpg",
   contactPhotoTopLeft: "/portfolio/assets/contact-photo-top-left.jpg",
@@ -64,7 +70,7 @@ export const coverContent = {
   brand: "PASSAPORTERF",
   title: "Portfolio",
   eyebrow: "UGC CREATORS",
-  year: "2026",
+  year: "2027",
   category: "TRAVEL & LIFESTYLE",
   tagline: "Travel content, elevated.",
 } as const;
@@ -122,27 +128,27 @@ export const lifestylePortfolio: PortfolioYoutubeVideoItem[] = [
   },
   {
     type: "youtube",
-    url: "https://youtube.com/shorts/wprReFDmm3k",
-    title: "Rituals",
+    url: "https://youtube.com/shorts/1Q0neFSIeXI",
+    title: "WOW",
     subtitle: "Product Review",
     category: "BEAUTY",
-    poster: "/portfolio/assets/lifestyle/rituals.jpg",
+    poster: "/portfolio/assets/lifestyle/wow.png",
   },
   {
     type: "youtube",
-    url: "https://youtube.com/shorts/m0kZJLalfDo",
-    title: "Aurlux",
-    subtitle: "Testimonial",
-    category: "BEAUTY",
-    poster: "/portfolio/assets/lifestyle/aurlux.jpg",
+    url: "https://youtube.com/shorts/OjMDPfG5upQ",
+    title: "Morena Rosa",
+    subtitle: "Portuguese",
+    category: "FASHION",
+    poster: "/portfolio/assets/lifestyle/morena-rosa.png",
   },
   {
     type: "youtube",
-    url: "https://youtube.com/shorts/2azeMeM2sEM",
-    title: "Kiko Milano",
-    subtitle: "Problem/Solution",
+    url: "https://youtube.com/shorts/DMGuMwDJD_0",
+    title: "Dubai Perfume Shop",
+    subtitle: "Product Showcase",
     category: "BEAUTY",
-    poster: "/portfolio/assets/lifestyle/kiko-milano.jpg",
+    poster: "/portfolio/assets/lifestyle/dubai-perfume-shop.png",
   },
 ];
 
@@ -150,6 +156,42 @@ export const lifestylePortfolio: PortfolioYoutubeVideoItem[] = [
  * Travel gallery — set `url` to a public YouTube Shorts link.
  */
 export const travelPortfolio: PortfolioYoutubeVideoItem[] = [
+  {
+    type: "youtube",
+    url: "https://youtube.com/shorts/vjD1FgWtPuo",
+    title: "Fire",
+    subtitle: "Experience Storytelling",
+    category: "RESTAURANT",
+    poster: "/portfolio/assets/travel/dublin-fire.jpg",
+    posterObjectPosition: "center bottom",
+  },
+  // Row 1 slots 2–4 — set `url` and `poster` when ready.
+  {
+    type: "youtube",
+    url: "https://youtube.com/shorts/Q-aDjLFXuSg",
+    title: "Grandior",
+    subtitle: "Testimonial Video Content",
+    category: "HOTEL",
+    poster: "/portfolio/assets/travel/grandior-prague.png",
+    posterObjectPosition: "50% 82%",
+  },
+  {
+    type: "youtube",
+    url: "https://youtube.com/shorts/4zdHrHSfRH0",
+    title: "Omio",
+    subtitle: "Voiceover Storytelling",
+    category: "EXPERIENCE",
+    poster: "/portfolio/assets/travel/omio.png",
+  },
+  {
+    type: "youtube",
+    url: "https://youtube.com/shorts/VLOkn8u691E",
+    title: "Club Med",
+    subtitle: "Experience Storytelling",
+    category: "SKI HOTEL",
+    poster: "/portfolio/assets/travel/club-med.png",
+    posterObjectPosition: "50% 22%",
+  },
   {
     type: "youtube",
     url: "https://www.youtube.com/shorts/u_xElmWrElE",
@@ -160,11 +202,11 @@ export const travelPortfolio: PortfolioYoutubeVideoItem[] = [
   },
   {
     type: "youtube",
-    url: "https://www.youtube.com/shorts/tmpPtCcyDaI",
-    title: "Primark",
+    url: "https://youtube.com/shorts/b5uO55Ny6ss",
+    title: "The Ivy",
     subtitle: "Testimonial Video Content",
-    category: "LUGGAGE",
-    poster: "/portfolio/assets/travel/primark.jpg",
+    category: "RESTAURANT",
+    poster: "/portfolio/assets/travel/the-ivy.png",
   },
   {
     type: "youtube",
@@ -176,11 +218,14 @@ export const travelPortfolio: PortfolioYoutubeVideoItem[] = [
   },
   {
     type: "youtube",
-    url: "https://www.youtube.com/shorts/MRtSr_447fM",
-    title: "Finn Lough",
-    subtitle: "Experience Storytelling",
+    url: "https://youtube.com/shorts/xGAJJ6eGhYM",
+    title: "Steam Pier",
+    subtitle: "Visual Storytelling",
     category: "HOTEL",
-    poster: "/portfolio/assets/travel/finn-lough.jpg",
+    poster: "/portfolio/assets/travel/steam-pier.png",
+    posterObjectPosition: "58% 90%",
+    posterBrightness: 1.22,
+    posterOverlayOpacity: 0.08,
   },
 ];
 
@@ -192,14 +237,14 @@ export const photosPortfolio: PhotosPortfolioItem[] = [
     subtitle: "Luxury Stay",
     category: "Photography",
     media: "/portfolio/assets/photos/01.jpg",
-    gridSlot: "left",
+    gridSlot: "right",
   },
   {
     type: "image",
     title: "Kiko Milano",
     subtitle: "Beauty",
     category: "Photography",
-    media: "/portfolio/assets/photos/02.jpg",
+    media: "/portfolio/assets/photos/beauty-device.jpg",
     gridSlot: "mid-top-left",
   },
   {
@@ -207,15 +252,7 @@ export const photosPortfolio: PhotosPortfolioItem[] = [
     title: "Rituals",
     subtitle: "Lifestyle",
     category: "Photography",
-    media: "/portfolio/assets/photos/03.jpg",
-    gridSlot: "mid-top-right",
-  },
-  {
-    type: "image",
-    title: "Pilot Athens",
-    subtitle: "Dining",
-    category: "Photography",
-    media: "/portfolio/assets/photos/04.jpg",
+    media: "/portfolio/assets/photos/breakfast.jpg",
     gridSlot: "mid-bottom",
   },
   {
@@ -223,8 +260,8 @@ export const photosPortfolio: PhotosPortfolioItem[] = [
     title: "Iunik",
     subtitle: "Fashion",
     category: "Photography",
-    media: "/portfolio/assets/photos/06.jpg",
-    gridSlot: "right",
+    media: "/portfolio/assets/photos/budapest.jpg",
+    gridSlot: "left",
   },
 ];
 

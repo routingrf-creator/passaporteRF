@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PortfolioContent } from "./portfolio-content";
 
 export const metadata: Metadata = {
-  title: "Portfolio 2026",
+  title: "Portfolio 2027",
   description:
     "PassaporteRF portfolio — premium travel and lifestyle UGC creators. Explore our work, services, and partnership opportunities.",
 };

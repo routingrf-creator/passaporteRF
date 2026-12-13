@@ -159,7 +159,9 @@ const pt = {
       visualizacoes: "Visualizações Mensais",
       interacoes: "Interações Mensais",
       alcancadas: "Contas Alcançadas",
+      seguidores: "Seguidores nas redes sociais",
       proximoDestino: "Próximo Destino",
+      proximoDestinoNome: "Suíça",
       destinosVisitados: "Destinos Visitados",
     },
     destinationCard: {
@@ -593,7 +595,9 @@ const pt = {
       visualizacoes: "Monthly Views",
       interacoes: "Monthly Interactions",
       alcancadas: "Accounts Reached",
+      seguidores: "Followers across social media",
       proximoDestino: "Next Destination",
+      proximoDestinoNome: "Switzerland",
       destinosVisitados: "Destinations Visited",
     },
     destinationCard: {
@@ -1021,7 +1025,9 @@ const pt = {
       visualizacoes: "Visualizaciones Mensuales",
       interacoes: "Interacciones Mensuales",
       alcancadas: "Cuentas Alcanzadas",
+      seguidores: "Seguidores en redes sociales",
       proximoDestino: "Próximo Destino",
+      proximoDestinoNome: "Suiza",
       destinosVisitados: "Destinos Visitados",
     },
     destinationCard: {
@@ -1442,7 +1448,9 @@ const pt = {
       visualizacoes: "Vues Mensuelles",
       interacoes: "Interactions Mensuelles",
       alcancadas: "Comptes Atteints",
+      seguidores: "Abonnés sur les réseaux sociaux",
       proximoDestino: "Prochaine Destination",
+      proximoDestinoNome: "Suisse",
       destinosVisitados: "Destinations Visitées",
     },
     destinationCard: {
@@ -1841,7 +1849,9 @@ const pt = {
       visualizacoes: "Monatliche Aufrufe",
       interacoes: "Monatliche Interaktionen",
       alcancadas: "Erreichte Konten",
+      seguidores: "Follower in den sozialen Medien",
       proximoDestino: "Nächstes Reiseziel",
+      proximoDestinoNome: "Schweiz",
       destinosVisitados: "Besuchte Reiseziele",
     },
     destinationCard: {

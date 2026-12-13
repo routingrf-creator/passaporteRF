@@ -11,11 +11,10 @@ import {
 import { Reveal, StaggerItem, StaggerReveal } from "./reveal";
 
 const slotClasses: Record<PhotosPortfolioItem["gridSlot"], string> = {
-  left: "md:col-start-1 md:row-span-2",
+  left: "md:col-start-1 md:row-start-1 md:row-span-2",
   "mid-top-left": "md:col-start-2 md:row-start-1",
-  "mid-top-right": "md:col-start-3 md:row-start-1",
-  "mid-bottom": "md:col-span-2 md:col-start-2 md:row-start-2",
-  right: "md:col-start-4 md:row-span-2",
+  "mid-bottom": "md:col-start-2 md:row-start-2",
+  right: "md:col-start-3 md:row-start-1 md:row-span-2",
 };
 
 export function PhotosGallerySection({
@@ -37,7 +36,7 @@ export function PhotosGallerySection({
         <PortfolioScriptLabel>{sections.photos}</PortfolioScriptLabel>
       </Reveal>
 
-      <StaggerReveal className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4 md:grid-rows-2 md:gap-5 md:[grid-auto-rows:minmax(180px,1fr)]">
+      <StaggerReveal className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-[minmax(0,1.2fr)_minmax(0,0.72fr)_minmax(0,1.2fr)] md:grid-rows-2 md:gap-x-2 md:gap-y-2.5 md:[grid-auto-rows:minmax(180px,1fr)]">
         {items.map((item, index) => (
           <StaggerItem
             key={`${item.title}-${item.media}`}

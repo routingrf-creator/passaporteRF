@@ -1,6 +1,6 @@
 export const portfolioPagePt = {
   meta: {
-    title: "Portfólio 2026",
+    title: "Portfólio 2027",
     description:
       "Portfólio PassaporteRF — criadores UGC premium de viagem e lifestyle. Conheça nosso trabalho, serviços e oportunidades de parceria.",
   },
@@ -51,22 +51,45 @@ export const portfolioPagePt = {
     travel: "Travel",
     photos: "Fotos",
   },
+  categoryLabels: {
+    RESTAURANT: "RESTAURANTE",
+    HOTEL: "HOTEL",
+    EXPERIENCE: "EXPERIÊNCIA",
+    FASHION: "MODA",
+    "SKI HOTEL": "HOTEL DE ESQUI",
+    BEAUTY: "BELEZA",
+  },
   lifestyleItems: [
     { title: "Prada", subtitle: "Unboxing", category: "MODA" },
-    { title: "Rituals", subtitle: "Review de Produto", category: "BELEZA" },
-    { title: "Aurlux", subtitle: "Depoimento", category: "BELEZA" },
-    { title: "Kiko Milano", subtitle: "Problema/Solução", category: "BELEZA" },
+    { title: "WOW", subtitle: "Review de Produto" },
+    { title: "Morena Rosa", subtitle: "Português" },
+    { title: "Dubai Perfume Shop", subtitle: "Vitrine de Produto" },
   ],
   travelItems: [
+    {
+      title: "Fire",
+      subtitle: "Storytelling de Experiência",
+    },
+    {
+      title: "Grandior",
+      subtitle: "Conteúdo de Vídeo Depoimento",
+    },
+    {
+      title: "Omio",
+      subtitle: "Storytelling com Locução",
+    },
+    {
+      title: "Club Med",
+      subtitle: "Storytelling de Experiência",
+    },
     {
       title: "Royal Caribbean",
       subtitle: "Storytelling de Experiência",
       category: "CRUZEIRO",
     },
     {
-      title: "Primark",
-      subtitle: "Conteúdo de Depoimento",
-      category: "BAGAGEM",
+      title: "The Ivy",
+      subtitle: "Conteúdo de Vídeo Depoimento",
     },
     {
       title: "Acropolis",
@@ -74,16 +97,14 @@ export const portfolioPagePt = {
       category: "EXPERIÊNCIA",
     },
     {
-      title: "Finn Lough",
-      subtitle: "Storytelling de Experiência",
-      category: "HOTEL",
+      title: "Steam Pier",
+      subtitle: "Storytelling Visual",
     },
   ],
   photosItems: [
     { title: "Finn Lough", subtitle: "Hospedagem de Luxo", category: "Fotografia" },
     { title: "Kiko Milano", subtitle: "Beleza", category: "Fotografia" },
     { title: "Rituals", subtitle: "Lifestyle", category: "Fotografia" },
-    { title: "Pilot Athens", subtitle: "Gastronomia", category: "Fotografia" },
     { title: "Prada", subtitle: "Moda", category: "Fotografia" },
   ],
   investment: {
@@ -133,6 +154,29 @@ export const portfolioPagePt = {
       },
     ],
   },
+  impact: {
+    heading: "ALÉM DO CONTEÚDO",
+    script: "Impacto real",
+    tagline: "Dois criadores. Cinco canais. Uma visão em comum.",
+    stats: [
+      { value: "10K+", label: "Seguidores combinados", detail: "" },
+      {
+        value: "1.5M+",
+        label: "Visualizações em 30 dias em uma única conta",
+        detail: "",
+      },
+      {
+        value: "3M+",
+        label: "Pico de visualizações mensais na conta de viagem",
+        detail: "",
+      },
+      {
+        value: "2",
+        label: "Idiomas do conteúdo",
+        detail: "Inglês e português",
+      },
+    ],
+  },
   process: {
     heading: "PROCESSO",
     steps: ["Briefing", "Conceito Criativo", "Gravação", "Edição", "Entrega"],
@@ -146,6 +190,7 @@ export const portfolioPagePt = {
     label: "Vídeo",
     invalidLink:
       "Link do YouTube Shorts inválido. Atualize url em src/content/portfolio.ts.",
+    placeholder: "Adicione o link do YouTube Shorts",
     play: "Reproduzir vídeo",
     pause: "Pausar vídeo",
     close: "Fechar vídeo",
@@ -161,7 +206,7 @@ export const portfolioPagePt = {
 
 export const portfolioPageEn = {
   meta: {
-    title: "Portfolio 2026",
+    title: "Portfolio 2027",
     description:
       "PassaporteRF portfolio — premium travel and lifestyle UGC creators. Explore our work, services, and partnership opportunities.",
   },
@@ -212,22 +257,45 @@ export const portfolioPageEn = {
     travel: "Travel",
     photos: "Photos",
   },
+  categoryLabels: {
+    RESTAURANT: "RESTAURANT",
+    HOTEL: "HOTEL",
+    EXPERIENCE: "EXPERIENCE",
+    FASHION: "FASHION",
+    "SKI HOTEL": "SKI HOTEL",
+    BEAUTY: "BEAUTY",
+  },
   lifestyleItems: [
     { title: "Prada", subtitle: "Unboxing", category: "FASHION" },
-    { title: "Rituals", subtitle: "Product Review", category: "BEAUTY" },
-    { title: "Aurlux", subtitle: "Testimonial", category: "BEAUTY" },
-    { title: "Kiko Milano", subtitle: "Problem/Solution", category: "BEAUTY" },
+    { title: "WOW", subtitle: "Product Review" },
+    { title: "Morena Rosa", subtitle: "Portuguese" },
+    { title: "Dubai Perfume Shop", subtitle: "Product Showcase" },
   ],
   travelItems: [
+    {
+      title: "Fire",
+      subtitle: "Experience Storytelling",
+    },
+    {
+      title: "Grandior",
+      subtitle: "Testimonial Video Content",
+    },
+    {
+      title: "Omio",
+      subtitle: "Voiceover Storytelling",
+    },
+    {
+      title: "Club Med",
+      subtitle: "Experience Storytelling",
+    },
     {
       title: "Royal Caribbean",
       subtitle: "Experience Storytelling",
       category: "CRUISE",
     },
     {
-      title: "Primark",
+      title: "The Ivy",
       subtitle: "Testimonial Video Content",
-      category: "LUGGAGE",
     },
     {
       title: "Acropolis",
@@ -235,16 +303,14 @@ export const portfolioPageEn = {
       category: "EXPERIENCE",
     },
     {
-      title: "Finn Lough",
-      subtitle: "Experience Storytelling",
-      category: "HOTEL",
+      title: "Steam Pier",
+      subtitle: "Visual Storytelling",
     },
   ],
   photosItems: [
     { title: "Finn Lough", subtitle: "Luxury Stay", category: "Photography" },
     { title: "Kiko Milano", subtitle: "Beauty", category: "Photography" },
     { title: "Rituals", subtitle: "Lifestyle", category: "Photography" },
-    { title: "Pilot Athens", subtitle: "Dining", category: "Photography" },
     { title: "Prada", subtitle: "Fashion", category: "Photography" },
   ],
   investment: {
@@ -294,6 +360,29 @@ export const portfolioPageEn = {
       },
     ],
   },
+  impact: {
+    heading: "BEYOND CONTENT",
+    script: "Real Impact",
+    tagline: "Two creators. Five social channels. One shared vision.",
+    stats: [
+      { value: "10K+", label: "Combined Followers", detail: "" },
+      {
+        value: "1.5M+",
+        label: "Views in 30 days on a single account",
+        detail: "",
+      },
+      {
+        value: "3M+",
+        label: "Peak monthly views on our travel account",
+        detail: "",
+      },
+      {
+        value: "2",
+        label: "Content languages",
+        detail: "English & Portuguese",
+      },
+    ],
+  },
   process: {
     heading: "PROCESS",
     steps: ["Brief", "Creative Concept", "Filming", "Editing", "Delivery"],
@@ -307,6 +396,7 @@ export const portfolioPageEn = {
     label: "Video",
     invalidLink:
       "Invalid YouTube Shorts link. Update url in src/content/portfolio.ts.",
+    placeholder: "Add a YouTube Shorts link",
     play: "Play video",
     pause: "Pause video",
     close: "Close video",
@@ -322,7 +412,7 @@ export const portfolioPageEn = {
 
 export const portfolioPageEs = {
   meta: {
-    title: "Portafolio 2026",
+    title: "Portafolio 2027",
     description:
       "Portafolio PassaporteRF — creadores UGC premium de viajes y lifestyle. Explora nuestro trabajo, servicios y oportunidades de colaboración.",
   },
@@ -373,22 +463,45 @@ export const portfolioPageEs = {
     travel: "Travel",
     photos: "Fotos",
   },
+  categoryLabels: {
+    RESTAURANT: "RESTAURANTE",
+    HOTEL: "HOTEL",
+    EXPERIENCE: "EXPERIENCIA",
+    FASHION: "MODA",
+    "SKI HOTEL": "HOTEL DE ESQUÍ",
+    BEAUTY: "BELLEZA",
+  },
   lifestyleItems: [
     { title: "Prada", subtitle: "Unboxing", category: "MODA" },
-    { title: "Rituals", subtitle: "Reseña de Producto", category: "BELLEZA" },
-    { title: "Aurlux", subtitle: "Testimonial", category: "BELLEZA" },
-    { title: "Kiko Milano", subtitle: "Problema/Solución", category: "BELLEZA" },
+    { title: "WOW", subtitle: "Reseña de Producto" },
+    { title: "Morena Rosa", subtitle: "Portugués" },
+    { title: "Dubai Perfume Shop", subtitle: "Exhibición de Producto" },
   ],
   travelItems: [
+    {
+      title: "Fire",
+      subtitle: "Storytelling de Experiencia",
+    },
+    {
+      title: "Grandior",
+      subtitle: "Contenido de Video Testimonial",
+    },
+    {
+      title: "Omio",
+      subtitle: "Storytelling con Locución",
+    },
+    {
+      title: "Club Med",
+      subtitle: "Storytelling de Experiencia",
+    },
     {
       title: "Royal Caribbean",
       subtitle: "Storytelling de Experiencia",
       category: "CRUCERO",
     },
     {
-      title: "Primark",
-      subtitle: "Contenido Testimonial",
-      category: "EQUIPAJE",
+      title: "The Ivy",
+      subtitle: "Contenido de Video Testimonial",
     },
     {
       title: "Acropolis",
@@ -396,16 +509,14 @@ export const portfolioPageEs = {
       category: "EXPERIENCIA",
     },
     {
-      title: "Finn Lough",
-      subtitle: "Storytelling de Experiencia",
-      category: "HOTEL",
+      title: "Steam Pier",
+      subtitle: "Storytelling Visual",
     },
   ],
   photosItems: [
     { title: "Finn Lough", subtitle: "Estancia de Lujo", category: "Fotografía" },
     { title: "Kiko Milano", subtitle: "Belleza", category: "Fotografía" },
     { title: "Rituals", subtitle: "Lifestyle", category: "Fotografía" },
-    { title: "Pilot Athens", subtitle: "Gastronomía", category: "Fotografía" },
     { title: "Prada", subtitle: "Moda", category: "Fotografía" },
   ],
   investment: {
@@ -455,6 +566,29 @@ export const portfolioPageEs = {
       },
     ],
   },
+  impact: {
+    heading: "MÁS ALLÁ DEL CONTENIDO",
+    script: "Impacto real",
+    tagline: "Dos creadores. Cinco canales. Una visión compartida.",
+    stats: [
+      { value: "10K+", label: "Seguidores combinados", detail: "" },
+      {
+        value: "1.5M+",
+        label: "Visualizaciones en 30 días en una sola cuenta",
+        detail: "",
+      },
+      {
+        value: "3M+",
+        label: "Pico de visualizaciones mensuales en nuestra cuenta de viajes",
+        detail: "",
+      },
+      {
+        value: "2",
+        label: "Idiomas del contenido",
+        detail: "Inglés y portugués",
+      },
+    ],
+  },
   process: {
     heading: "PROCESO",
     steps: ["Briefing", "Concepto Creativo", "Filmación", "Edición", "Entrega"],
@@ -468,6 +602,7 @@ export const portfolioPageEs = {
     label: "Video",
     invalidLink:
       "Enlace de YouTube Shorts no válido. Actualiza url en src/content/portfolio.ts.",
+    placeholder: "Añade el enlace de YouTube Shorts",
     play: "Reproducir video",
     pause: "Pausar video",
     close: "Cerrar video",
@@ -483,7 +618,7 @@ export const portfolioPageEs = {
 
 export const portfolioPageFr = {
   meta: {
-    title: "Portfolio 2026",
+    title: "Portfolio 2027",
     description:
       "Portfolio PassaporteRF — créateurs UGC premium voyage et lifestyle. Découvrez notre travail, nos services et nos opportunités de partenariat.",
   },
@@ -534,22 +669,45 @@ export const portfolioPageFr = {
     travel: "Travel",
     photos: "Photos",
   },
+  categoryLabels: {
+    RESTAURANT: "RESTAURANT",
+    HOTEL: "HÔTEL",
+    EXPERIENCE: "EXPÉRIENCE",
+    FASHION: "MODE",
+    "SKI HOTEL": "HÔTEL SKI",
+    BEAUTY: "BEAUTÉ",
+  },
   lifestyleItems: [
     { title: "Prada", subtitle: "Unboxing", category: "MODE" },
-    { title: "Rituals", subtitle: "Test Produit", category: "BEAUTÉ" },
-    { title: "Aurlux", subtitle: "Témoignage", category: "BEAUTÉ" },
-    { title: "Kiko Milano", subtitle: "Problème/Solution", category: "BEAUTÉ" },
+    { title: "WOW", subtitle: "Test Produit" },
+    { title: "Morena Rosa", subtitle: "Portugais" },
+    { title: "Dubai Perfume Shop", subtitle: "Présentation produit" },
   ],
   travelItems: [
+    {
+      title: "Fire",
+      subtitle: "Storytelling d'expérience",
+    },
+    {
+      title: "Grandior",
+      subtitle: "Contenu vidéo témoignage",
+    },
+    {
+      title: "Omio",
+      subtitle: "Storytelling avec voix off",
+    },
+    {
+      title: "Club Med",
+      subtitle: "Storytelling d'expérience",
+    },
     {
       title: "Royal Caribbean",
       subtitle: "Storytelling d'expérience",
       category: "CROISIÈRE",
     },
     {
-      title: "Primark",
-      subtitle: "Contenu témoignage",
-      category: "BAGAGES",
+      title: "The Ivy",
+      subtitle: "Contenu vidéo témoignage",
     },
     {
       title: "Acropolis",
@@ -557,16 +715,14 @@ export const portfolioPageFr = {
       category: "EXPÉRIENCE",
     },
     {
-      title: "Finn Lough",
-      subtitle: "Storytelling d'expérience",
-      category: "HÔTEL",
+      title: "Steam Pier",
+      subtitle: "Storytelling visuel",
     },
   ],
   photosItems: [
     { title: "Finn Lough", subtitle: "Séjour de luxe", category: "Photographie" },
     { title: "Kiko Milano", subtitle: "Beauté", category: "Photographie" },
     { title: "Rituals", subtitle: "Lifestyle", category: "Photographie" },
-    { title: "Pilot Athens", subtitle: "Gastronomie", category: "Photographie" },
     { title: "Prada", subtitle: "Mode", category: "Photographie" },
   ],
   investment: {
@@ -616,6 +772,29 @@ export const portfolioPageFr = {
       },
     ],
   },
+  impact: {
+    heading: "AU-DELÀ DU CONTENU",
+    script: "Impact réel",
+    tagline: "Deux créateurs. Cinq réseaux. Une vision commune.",
+    stats: [
+      { value: "10K+", label: "Abonnés combinés", detail: "" },
+      {
+        value: "1.5M+",
+        label: "Vues en 30 jours sur un seul compte",
+        detail: "",
+      },
+      {
+        value: "3M+",
+        label: "Pic de vues mensuelles sur notre compte voyage",
+        detail: "",
+      },
+      {
+        value: "2",
+        label: "Langues du contenu",
+        detail: "Anglais et portugais",
+      },
+    ],
+  },
   process: {
     heading: "PROCESSUS",
     steps: ["Brief", "Concept créatif", "Tournage", "Montage", "Livraison"],
@@ -629,6 +808,7 @@ export const portfolioPageFr = {
     label: "Vidéo",
     invalidLink:
       "Lien YouTube Shorts invalide. Mettez à jour url dans src/content/portfolio.ts.",
+    placeholder: "Ajoutez le lien YouTube Shorts",
     play: "Lire la vidéo",
     pause: "Mettre en pause",
     close: "Fermer la vidéo",
@@ -644,7 +824,7 @@ export const portfolioPageFr = {
 
 export const portfolioPageDe = {
   meta: {
-    title: "Portfolio 2026",
+    title: "Portfolio 2027",
     description:
       "PassaporteRF Portfolio — Premium-Reise- und Lifestyle-UGC-Creator. Entdecken Sie unsere Arbeit, Services und Partnerschaftsmöglichkeiten.",
   },
@@ -695,22 +875,45 @@ export const portfolioPageDe = {
     travel: "Travel",
     photos: "Fotos",
   },
+  categoryLabels: {
+    RESTAURANT: "RESTAURANT",
+    HOTEL: "HOTEL",
+    EXPERIENCE: "ERLEBNIS",
+    FASHION: "MODE",
+    "SKI HOTEL": "SKIHOTEL",
+    BEAUTY: "BEAUTY",
+  },
   lifestyleItems: [
     { title: "Prada", subtitle: "Unboxing", category: "MODE" },
-    { title: "Rituals", subtitle: "Produktreview", category: "BEAUTY" },
-    { title: "Aurlux", subtitle: "Testimonial", category: "BEAUTY" },
-    { title: "Kiko Milano", subtitle: "Problem/Lösung", category: "BEAUTY" },
+    { title: "WOW", subtitle: "Produktreview" },
+    { title: "Morena Rosa", subtitle: "Portugiesisch" },
+    { title: "Dubai Perfume Shop", subtitle: "Produktpräsentation" },
   ],
   travelItems: [
+    {
+      title: "Fire",
+      subtitle: "Erlebnis-Storytelling",
+    },
+    {
+      title: "Grandior",
+      subtitle: "Testimonial-Video-Inhalt",
+    },
+    {
+      title: "Omio",
+      subtitle: "Voiceover-Storytelling",
+    },
+    {
+      title: "Club Med",
+      subtitle: "Erlebnis-Storytelling",
+    },
     {
       title: "Royal Caribbean",
       subtitle: "Erlebnis-Storytelling",
       category: "KREUZFAHRT",
     },
     {
-      title: "Primark",
-      subtitle: "Testimonial-Video",
-      category: "GEPÄCK",
+      title: "The Ivy",
+      subtitle: "Testimonial-Video-Inhalt",
     },
     {
       title: "Acropolis",
@@ -718,16 +921,14 @@ export const portfolioPageDe = {
       category: "ERLEBNIS",
     },
     {
-      title: "Finn Lough",
-      subtitle: "Erlebnis-Storytelling",
-      category: "HOTEL",
+      title: "Steam Pier",
+      subtitle: "Visuelles Storytelling",
     },
   ],
   photosItems: [
     { title: "Finn Lough", subtitle: "Luxusaufenthalt", category: "Fotografie" },
     { title: "Kiko Milano", subtitle: "Beauty", category: "Fotografie" },
     { title: "Rituals", subtitle: "Lifestyle", category: "Fotografie" },
-    { title: "Pilot Athens", subtitle: "Dining", category: "Fotografie" },
     { title: "Prada", subtitle: "Mode", category: "Fotografie" },
   ],
   investment: {
@@ -777,6 +978,29 @@ export const portfolioPageDe = {
       },
     ],
   },
+  impact: {
+    heading: "MEHR ALS INHALT",
+    script: "Echte Wirkung",
+    tagline: "Zwei Creator. Fünf Kanäle. Eine gemeinsame Vision.",
+    stats: [
+      { value: "10K+", label: "Kombinierte Follower", detail: "" },
+      {
+        value: "1.5M+",
+        label: "Aufrufe in 30 Tagen auf einem Konto",
+        detail: "",
+      },
+      {
+        value: "3M+",
+        label: "Monatliche Spitzenaufrufe auf unserem Reisekonto",
+        detail: "",
+      },
+      {
+        value: "2",
+        label: "Inhaltssprachen",
+        detail: "Englisch und Portugiesisch",
+      },
+    ],
+  },
   process: {
     heading: "PROZESS",
     steps: ["Briefing", "Kreativkonzept", "Dreh", "Schnitt", "Lieferung"],
@@ -790,6 +1014,7 @@ export const portfolioPageDe = {
     label: "Video",
     invalidLink:
       "Ungültiger YouTube-Shorts-Link. Aktualisieren Sie url in src/content/portfolio.ts.",
+    placeholder: "YouTube-Shorts-Link hinzufügen",
     play: "Video abspielen",
     pause: "Video pausieren",
     close: "Video schließen",

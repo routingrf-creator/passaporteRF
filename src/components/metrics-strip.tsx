@@ -1,19 +1,39 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Eye, Heart, Users, Plane, Globe } from "lucide-react";
+import { Eye, Heart, Users, UserPlus, Plane, Globe } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useT } from "@/contexts/language-context";
 
-const icons = [Eye, Heart, Users, Plane, Globe] as const;
-const metricValues = ["+3M", "+100mil", "+1.2M", "Italia", "30+"] as const;
+const icons = [Eye, Heart, Users, UserPlus, Plane, Globe] as const;
 const metricKeys = [
   "visualizacoes",
   "interacoes",
   "alcancadas",
+  "seguidores",
   "proximoDestino",
   "destinosVisitados",
 ] as const;
+
+function metricValue(
+  key: (typeof metricKeys)[number],
+  destinationName: string,
+) {
+  switch (key) {
+    case "visualizacoes":
+      return "+3M";
+    case "interacoes":
+      return "+100mil";
+    case "alcancadas":
+      return "+1.2M";
+    case "seguidores":
+      return "10K+";
+    case "proximoDestino":
+      return destinationName;
+    case "destinosVisitados":
+      return "30+";
+  }
+}
 
 const containerVariants = {
   hidden: {},
@@ -29,13 +49,7 @@ const itemVariants = {
   },
 };
 
-const colClasses = [
-  "col-span-2 lg:col-span-1 lg:col-start-auto",
-  "col-span-2 lg:col-span-1 lg:col-start-auto",
-  "col-span-2 lg:col-span-1 lg:col-start-auto",
-  "col-span-2 col-start-2 lg:col-span-1 lg:col-start-auto",
-  "col-span-2 lg:col-span-1 lg:col-start-auto",
-] as const;
+const colClass = "col-span-2 lg:col-span-1";
 
 interface MetricsStripProps {
   className?: string;
@@ -57,10 +71,11 @@ export function MetricsStrip({ className }: MetricsStripProps) {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-40px" }}
-        className="mx-auto grid max-w-6xl grid-cols-6 gap-4 px-4 sm:gap-5 lg:grid-cols-5"
+        className="mx-auto grid max-w-7xl grid-cols-6 gap-4 px-4 sm:gap-5"
       >
         {metricKeys.map((key, index) => {
           const Icon = icons[index];
+          const value = metricValue(key, t.metrics.proximoDestinoNome);
           return (
             <motion.div
               key={key}
@@ -69,7 +84,7 @@ export function MetricsStrip({ className }: MetricsStripProps) {
               transition={{ type: "spring", stiffness: 300, damping: 20 }}
               className={cn(
                 "flex flex-col items-center gap-3 rounded-2xl border border-white/15 bg-white/10 px-4 py-6 text-center text-white backdrop-blur-md transition-colors duration-300 hover:border-white/25 hover:bg-white/15 sm:px-6",
-                colClasses[index]
+                colClass
               )}
             >
               <motion.div
@@ -79,7 +94,7 @@ export function MetricsStrip({ className }: MetricsStripProps) {
                 <Icon className="size-6 text-passport-yellow" />
               </motion.div>
               <span className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-                {metricValues[index]}
+                {value}
               </span>
               <span className="text-sm text-white/80">{t.metrics[key]}</span>
             </motion.div>

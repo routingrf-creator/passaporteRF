@@ -21,7 +21,7 @@ export function usePortfolioPage() {
       meta: p.meta,
       cover: {
         brand: "PASSAPORTERF" as const,
-        year: "2026" as const,
+        year: "2027" as const,
         ...p.cover,
       },
       whoWeAre: p.whoWeAre,
@@ -29,6 +29,7 @@ export function usePortfolioPage() {
       services: p.services,
       sections: p.sections,
       investment: p.investment,
+      impact: p.impact,
       process: p.process,
       contact: {
         ...p.contact,
@@ -39,14 +40,36 @@ export function usePortfolioPage() {
       portfolioVideo: p.portfolioVideo,
       mediaKitDownload: p.mediaKitDownload,
       assets: portfolioAssets,
-      lifestylePortfolio: lifestylePortfolio.map((item, index) => ({
-        ...item,
-        ...p.lifestyleItems[index],
-      })),
-      travelPortfolio: travelPortfolio.map((item, index) => ({
-        ...item,
-        ...p.travelItems[index],
-      })),
+      lifestylePortfolio: lifestylePortfolio.map((item, index) => {
+        const localized = p.lifestyleItems[index];
+        const fromLabel =
+          p.categoryLabels?.[
+            item.category as keyof typeof p.categoryLabels
+          ];
+        return {
+          ...item,
+          ...localized,
+          category:
+            fromLabel ??
+            ("category" in localized ? localized.category : undefined) ??
+            item.category,
+        };
+      }),
+      travelPortfolio: travelPortfolio.map((item, index) => {
+        const localized = p.travelItems[index];
+        const fromLabel =
+          p.categoryLabels?.[
+            item.category as keyof typeof p.categoryLabels
+          ];
+        return {
+          ...item,
+          ...localized,
+          category:
+            fromLabel ??
+            ("category" in localized ? localized.category : undefined) ??
+            item.category,
+        };
+      }),
       photosPortfolio: photosPortfolio.map((item, index) => ({
         ...item,
         ...p.photosItems[index],

@@ -46,12 +46,12 @@ export function WhoWeAreSection() {
         </div>
 
         <Reveal delay={0.1} className="lg:pt-6">
-          <div className="mx-auto aspect-square max-w-[520px] overflow-hidden lg:ml-auto">
+          <div className="mx-auto max-w-[420px] lg:ml-auto">
             <PortfolioImage
               src={assets.whoWeArePhoto}
               alt="Rafa and Fê"
               priority
-              className="h-full w-full object-cover"
+              className="h-auto w-full"
             />
           </div>
         </Reveal>

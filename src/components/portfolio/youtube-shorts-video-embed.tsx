@@ -32,6 +32,7 @@ export function YoutubeShortsVideoEmbed({
   const [loadError, setLoadError] = useState(false);
 
   const poster = resolvePortfolioMedia(item.poster);
+  const isPlaceholder = !item.url.trim() || /REPLACE_/i.test(item.url);
   const videoId = parseYoutubeVideoId(item.url);
   const isValid = Boolean(videoId);
   const videoTitle = `${item.title} — ${item.subtitle}`;
@@ -62,6 +63,18 @@ export function YoutubeShortsVideoEmbed({
 
     return () => window.clearTimeout(timeout);
   }, [isActive, embedUrl]);
+
+  if (isPlaceholder) {
+    return (
+      <div
+        className={`flex aspect-[4/5] items-center justify-center bg-[#DDD8CF] p-6 text-center ${className ?? ""}`}
+      >
+        <p className="text-[11px] font-medium tracking-[0.18em] text-[#8A7B58] uppercase">
+          {portfolioVideo.placeholder}
+        </p>
+      </div>
+    );
+  }
 
   if (!isValid) {
     return (
@@ -138,8 +151,27 @@ export function YoutubeShortsVideoEmbed({
             loading={priority ? "eager" : "lazy"}
             decoding="async"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+            style={{
+              ...(item.posterObjectPosition
+                ? { objectPosition: item.posterObjectPosition }
+                : {}),
+              ...(item.posterBrightness
+                ? { filter: `brightness(${item.posterBrightness})` }
+                : {}),
+            }}
           />
-          <div className="absolute inset-0 bg-black/20 transition-colors group-hover:bg-black/30" />
+          <div
+            className={`absolute inset-0 bg-black transition-opacity ${
+              item.posterOverlayOpacity == null
+                ? "opacity-20 group-hover:opacity-30"
+                : "group-hover:opacity-[0.14]"
+            }`}
+            style={
+              item.posterOverlayOpacity != null
+                ? { opacity: item.posterOverlayOpacity }
+                : undefined
+            }
+          />
           <span className="absolute top-3 left-3 flex items-center gap-1.5 rounded-full bg-black/55 px-2.5 py-1 text-[10px] font-medium tracking-[0.12em] text-white uppercase backdrop-blur-sm">
             <Video className="size-3.5" />
             {portfolioVideo.label}

@@ -9,6 +9,7 @@ import { ServicesExpertiseSection } from "@/components/portfolio/services-expert
 import { PortfolioGallerySection } from "@/components/portfolio/portfolio-gallery-section";
 import { PhotosGallerySection } from "@/components/portfolio/photos-gallery-section";
 import { InvestmentGuideSection } from "@/components/portfolio/investment-guide-section";
+import { ImpactSection } from "@/components/portfolio/impact-section";
 import { ProcessSection } from "@/components/portfolio/process-section";
 import { ContactSection } from "@/components/portfolio/contact-section";
 import { PortfolioMediaKitDownload } from "@/components/portfolio/portfolio-media-kit-download";
@@ -26,14 +27,6 @@ export function PortfolioContent() {
         <WhyPartnerSection />
         <ServicesExpertiseSection />
         <PortfolioGallerySection
-          id="portfolio-lifestyle"
-          title={sections.lifestyle}
-          items={lifestylePortfolio}
-          activeVideoUrl={activeVideoUrl}
-          onPlayVideo={setActiveVideoUrl}
-          onStopVideo={() => setActiveVideoUrl(null)}
-        />
-        <PortfolioGallerySection
           id="portfolio-travel"
           title={sections.travel}
           items={travelPortfolio}
@@ -41,8 +34,17 @@ export function PortfolioContent() {
           onPlayVideo={setActiveVideoUrl}
           onStopVideo={() => setActiveVideoUrl(null)}
         />
+        <PortfolioGallerySection
+          id="portfolio-lifestyle"
+          title={sections.lifestyle}
+          items={lifestylePortfolio}
+          activeVideoUrl={activeVideoUrl}
+          onPlayVideo={setActiveVideoUrl}
+          onStopVideo={() => setActiveVideoUrl(null)}
+        />
         <PhotosGallerySection items={photosPortfolio} />
         <InvestmentGuideSection />
+        <ImpactSection />
         <ProcessSection />
         <ContactSection />
       </div>

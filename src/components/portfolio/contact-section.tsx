@@ -19,8 +19,8 @@ export function ContactSection() {
 
   return (
     <PortfolioPageShell id="contact">
-      <div className="grid min-h-[75svh] grid-cols-1 items-center sm:grid-cols-[minmax(0,240px)_minmax(0,1fr)_minmax(0,240px)] sm:gap-6 lg:grid-cols-[minmax(0,260px)_minmax(0,1fr)_minmax(0,260px)] lg:gap-10">
-        <Reveal className="hidden sm:block sm:self-start">
+      <div className="grid min-h-[75svh] grid-cols-1 items-center sm:grid-cols-[minmax(0,240px)_minmax(20rem,1fr)_minmax(0,240px)] sm:gap-6 lg:grid-cols-[minmax(0,260px)_minmax(20rem,1fr)_minmax(0,260px)] lg:gap-10">
+        <Reveal className="hidden min-w-0 sm:block sm:self-start">
           <div className="aspect-square w-full max-w-[260px] overflow-hidden">
             <PortfolioImage
               src={assets.contactPhotoTopLeft}
@@ -30,7 +30,7 @@ export function ContactSection() {
           </div>
         </Reveal>
 
-        <div className="flex flex-col items-center justify-center px-4 py-10 text-center sm:min-w-0 sm:px-2">
+        <div className="flex w-full min-w-0 flex-col items-center justify-center px-4 py-10 text-center sm:px-2">
           <Reveal>
             <p className="text-[10px] font-medium tracking-[0.34em] text-[#8A7B58] uppercase sm:text-[11px]">
               {contact.subheading}
@@ -49,13 +49,13 @@ export function ContactSection() {
             </p>
             <a
               href={contact.href}
-              className="mt-4 inline-block text-[13px] font-semibold tracking-[0.24em] text-[#8A7B58] uppercase transition-opacity hover:opacity-70 sm:text-sm"
+              className="mt-4 inline-block max-w-full text-[13px] font-semibold tracking-[0.24em] break-words text-[#8A7B58] uppercase transition-opacity hover:opacity-70 sm:text-sm"
             >
               {contact.email}
             </a>
           </Reveal>
 
-          <Reveal delay={0.2} className="mt-14 flex items-center gap-4 sm:gap-5">
+          <Reveal delay={0.2} className="mt-14 flex max-w-full flex-wrap items-center justify-center gap-4 sm:gap-5">
             {contact.social.map((link) => {
               const Icon = iconMap[link.label as keyof typeof iconMap] ?? Globe;
               return (
@@ -74,8 +74,8 @@ export function ContactSection() {
           </Reveal>
         </div>
 
-        <Reveal className="hidden sm:block sm:justify-self-end sm:self-end">
-          <div className="aspect-square w-full max-w-[260px] overflow-hidden">
+        <Reveal className="hidden min-w-0 sm:block sm:justify-self-end sm:self-end">
+          <div className="ml-auto aspect-square w-full max-w-[260px] overflow-hidden">
             <PortfolioImage
               src={assets.contactPhotoBottomRight}
               alt="Rafa and Fê"
